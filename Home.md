@@ -1,0 +1,2 @@
+# Filthy Peasants for Fantasy Grounds
+This extension for fantasy grounds provides automation support for the creation of level 0 peasant characters to use in funnel adventures as described in the [MCDM Arcadia](https://shop.mcdmproductions.com/collections/arcadia/products/arcadia-issue9) article of the same name.
