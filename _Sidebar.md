@@ -1,3 +1,6 @@
 * [[Home]]
 * [[Peasant Generation]]
   * [[Occupations]]
+  * [[Trinkets]]
+  * [[Ancestries]]
+  * [[Peasant Ancestry Traits]]
