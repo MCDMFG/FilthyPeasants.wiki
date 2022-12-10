@@ -1,0 +1,2 @@
+# Peasant Ancestry Traits
+The Ancestry Traits available to peasants are defined in the Peasant Traits window accessible from the Race window on the sidebar. The Peasant Traits window lists the name, ancestry, and heritage (if applicable) for each trait that is available to peasant characters. This list may either be edited by hand or the trait links may be directly dragged and dropped. The window also supports filtering by trait name, as well as Ancestry and Heritage drop downs.
