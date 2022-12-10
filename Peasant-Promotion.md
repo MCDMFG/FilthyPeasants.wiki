@@ -1,0 +1,2 @@
+# Peasant Promotion
+Have any peasants survived their ordeal who wish to pursue an exciting new career as an adventurer? Sign up Today! Simply press the LVL UP button from the Class & Level window, or drag and drop a Background or Class link, and you will be guided through the process of making any relevant character selections, including but not limited to Background, Class, Saving throws, and Skills.
