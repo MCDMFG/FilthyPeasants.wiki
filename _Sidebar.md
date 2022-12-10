@@ -1,3 +1,3 @@
 * [[Home]]
 * [[Peasant Generation]]
-  * [Occupations]
+  * [[Occupations]]
