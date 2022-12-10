@@ -4,3 +4,4 @@
   * [[Trinkets]]
   * [[Ancestries]]
   * [[Peasant Ancestry Traits]]
+* [[Peasant Promotion]]
