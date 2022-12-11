@@ -12,3 +12,5 @@ The peasant occupations table represents all of the occupations that are possibl
   * L can be a single level or a range of spell levels, e.g. "cantrip", "1st level spell", "2nd through 3rd level spell".
   * C is the name of the spell list to use, such as "Wizard" or "Druid Arctic Circle". Spell lists are accessible from the Classes list on the sidebar.
 * Multiples of an item are supported with leading "[d]" notation where d is and number or dice string. For example "[20] arrow" and "[1d6] Alchemist's Fire".
+
+![Occupations](https://user-images.githubusercontent.com/1416356/206880993-44eadc7a-97f1-45f5-b418-12c39418888c.jpg)
