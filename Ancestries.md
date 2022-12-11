@@ -1,1 +1,3 @@
 The Ancestries table represents all of the options for peasants. This table requires a single Ancestry column with the name of the ancestry or heritage (race and subrace in SRD vernacular). If the name of an ancestry is provided for an ancestry that has multiple heritages, one will be selected at random. All [[Peasant Ancestry Traits]] will be automatically added for the selected ancestry and heritage, along with the Size and Speed. In the event that an ancestry could not be resolved from this table, if for example neither the module containing the ancestry was not loaded, then it may be corrected later via drag and drop.
+
+![Ancestries](https://user-images.githubusercontent.com/1416356/206881067-7632cd86-634c-4c87-9008-a80d08bfad9d.jpg)
