@@ -1,5 +1,5 @@
 # Filthy Peasants for Fantasy Grounds
-This extension for fantasy grounds provides automation support for the creation of level 0 peasant characters to use in funnel adventures as described in the [MCDM Arcadia](https://shop.mcdmproductions.com/collections/arcadia/products/arcadia-issue9) article of the same name.
+This extension for fantasy grounds provides automation support for the creation of level 0 peasant characters to use in funnel adventures as described in the [MCDM Arcadia](https://shop.mcdmproductions.com/collections/arcadia/products/arcadia-issue9) article of the same name. You can pick this extension up for free on the [Forge](https://forge.fantasygrounds.com/shop/items/952/view).
 
 There are some general mechanical differences for level 0 peasants:
 * Ability scores are rolled in place using the method of rolling 4d6 and keeping the three highest, first strength, then dexterity, and so on. This means that seemingly nonsensical results can occur, which can be a good amount of fun to engage with in its own right. Roll up a tavern bouncer with a strength **score** of only 3? There _has_ to be a story there worth telling.
